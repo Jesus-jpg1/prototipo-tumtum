@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Pizza Place - Order Tracking</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style type="text/tailwindcss">
+    :root {
+      --pizza-red: #D92323;
+      --pizza-green: #228B22;
+      --pizza-white: #FFFFFF;
+      --pizza-light-gray: #F7F5F5;
+      --pizza-dark-gray: #333333;
+      --pizza-medium-gray: #a3a3a3;
+    }
+  </style>
+</head>
+<body class="bg-pizza-light-gray" style="font-family: 'Plus Jakarta Sans', sans-serif;">
+<div class="flex flex-col min-h-screen">
+<header class="bg-pizza-white shadow-md">
+<div class="container mx-auto px-6 py-4">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<svg class="h-8 w-8 text-pizza-red" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M44 11.2727C44 14.0109 39.8386 16.3957 33.69 17.6364C39.8386 18.877 44 21.2618 44 24C44 26.7382 39.8386 29.123 33.69 30.3636C39.8386 31.6043 44 33.9891 44 36.7273C44 40.7439 35.0457 44 24 44C12.9543 44 4 40.7439 4 36.7273C4 33.9891 8.16144 31.6043 14.31 30.3636C8.16144 29.123 4 26.7382 4 24C4 21.2618 8.16144 18.877 14.31 17.6364C8.16144 16.3957 4 14.0109 4 11.2727C4 7.25611 12.9543 4 24 4C35.0457 4 44 7.25611 44 11.2727Z" fill="currentColor"></path>
+</svg>
+<h1 class="text-2xl font-bold text-pizza-dark-gray">Pizza Place</h1>
+</div>
+<nav class="hidden md:flex items-center gap-8 text-pizza-dark-gray font-medium">
+<a class="hover:text-pizza-red transition-colors" href="#">Menu</a>
+<a class="hover:text-pizza-red transition-colors" href="#">Deals</a>
+<a class="hover:text-pizza-red transition-colors" href="#">Locations</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="flex items-center gap-2 rounded-full bg-pizza-red px-4 py-2 text-pizza-white font-bold hover:bg-red-700 transition-colors">
+<span class="material-symbols-outlined">shopping_cart</span>
+<span>Cart (2)</span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAb57yx2F5_BHub76tUNvFBISrKiR-mhBl2_sjeZ-T_g9IBMSw1TkIMJ_ghnaFnEgm1ItO-Ny7IkUdmTkOcgmZYJYt1bz_Fcq_6KkioxY9EWqh0Fl5y0Q4K4oFsBhv8BY_cmuirro5i5J9hfYSxmgVihAsaCxAIYh0cjRAlLv1OgBG33DlxcW9zagFhFURobQ7qh8vmdIlN5CL4ay9r6J_cGVcTKetK5gz3KycCRtBEI9prw9Z25yayaSi_zCk-nksfs2wG_adJ9TKF");'></div>
+</div>
+</div>
+</div>
+</header>
+<main class="flex-grow container mx-auto px-6 py-12">
+<div class="max-w-4xl mx-auto bg-pizza-white p-8 rounded-lg shadow-lg">
+<div class="text-center mb-10">
+<h2 class="text-4xl font-extrabold text-pizza-dark-gray">Track Your Order</h2>
+<p class="text-lg text-pizza-medium-gray mt-2">Order #123456789</p>
+</div>
+<div class="relative">
+<div class="absolute left-0 top-1/2 w-full h-1 -mt-0.5 bg-gray-200">
+<div class="h-full bg-pizza-green" style="width: 50%;"></div>
+</div>
+<div class="relative flex justify-between items-start">
+<div class="text-center w-1/4">
+<div class="relative flex flex-col items-center">
+<div class="w-8 h-8 rounded-full bg-pizza-green flex items-center justify-center text-pizza-white z-10">
+<span class="material-symbols-outlined">done</span>
+</div>
+<h3 class="mt-4 font-bold text-pizza-dark-gray">Order Received</h3>
+<p class="text-sm text-pizza-medium-gray mt-1">We've got your order.</p>
+</div>
+</div>
+<div class="text-center w-1/4">
+<div class="relative flex flex-col items-center">
+<div class="w-8 h-8 rounded-full bg-pizza-green flex items-center justify-center text-pizza-white z-10">
+<span class="material-symbols-outlined">restaurant_menu</span>
+</div>
+<h3 class="mt-4 font-bold text-pizza-dark-gray">In Preparation</h3>
+<p class="text-sm text-pizza-medium-gray mt-1">The kitchen is cookin'.</p>
+</div>
+</div>
+<div class="text-center w-1/4">
+<div class="relative flex flex-col items-center">
+<div class="w-8 h-8 rounded-full bg-gray-300 flex items-center justify-center text-gray-500 z-10 animate-pulse">
+<span class="material-symbols-outlined">local_shipping</span>
+</div>
+<h3 class="mt-4 font-bold text-pizza-dark-gray">Out for Delivery</h3>
+<p class="text-sm text-pizza-medium-gray mt-1">Your pizza is on its way!</p>
+</div>
+</div>
+<div class="text-center w-1/4">
+<div class="relative flex flex-col items-center">
+<div class="w-8 h-8 rounded-full bg-gray-300 flex items-center justify-center text-gray-500 z-10">
+<span class="material-symbols-outlined">home</span>
+</div>
+<h3 class="mt-4 font-bold text-pizza-medium-gray">Delivered</h3>
+<p class="text-sm text-pizza-medium-gray mt-1">Enjoy your meal!</p>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-12 pt-8 border-t border-gray-200 text-center">
+<p class="text-lg text-pizza-dark-gray">Estimated Delivery Time: <span class="font-bold text-pizza-red">7:45 PM</span></p>
+<p class="text-sm text-pizza-medium-gray mt-2">Your order is currently being prepared. We'll notify you when it's out for delivery.</p>
+</div>
+</div>
+</main>
+<footer class="bg-pizza-dark-gray text-pizza-light-gray py-6">
+<div class="container mx-auto text-center">
+<p>© 2024 Pizza Place. All Rights Reserved.</p>
+</div>
+</footer>
+</div>
+
+</body></html>

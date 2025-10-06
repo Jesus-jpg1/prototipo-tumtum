@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;700;900&amp;family=Plus+Jakarta+Sans:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<title>Pizza Place - Order History</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style type="text/tailwindcss">
+    :root {
+      --pizza-red: #ec3413;
+      --pizza-yellow: #ffc107;
+      --pizza-green: #4caf50;
+    }
+    .pizza-shadow {
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    }
+  </style>
+</head>
+<body class="bg-gray-50" style='font-family: "Plus Jakarta Sans", "Noto Sans", sans-serif;'>
+<div class="relative flex size-full min-h-screen flex-col bg-white">
+<div class="layout-container flex h-full grow flex-col">
+<header class="sticky top-0 z-10 bg-white shadow-md">
+<div class="flex items-center justify-between whitespace-nowrap px-10 py-4">
+<div class="flex items-center gap-3 text-stone-800">
+<svg class="h-10 w-10 text-[var(--pizza-red)]" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2Z"></path>
+<path d="m15.39 16.34-2.54-2.54a3.83 3.83 0 1 1-1.3-1.3l2.54 2.54a1 1 0 0 1 .29.71v.1a1 1 0 0 1-1 1h-.1a1 1 0 0 1-.71-.29l-4.14-4.14a1 1 0 0 1-.29-.71V9.5a1 1 0 0 1 1-1h.1a1 1 0 0 1 .71.29l4.14 4.14a1 1 0 0 1 .29.71v.1a1 1 0 0 1-1 1h-.1a1 1 0 0 1-.71-.29"></path>
+</svg>
+<h2 class="text-stone-800 text-2xl font-bold tracking-tight">Pizzaria</h2>
+</div>
+<nav class="flex items-center gap-8">
+<a class="text-stone-600 hover:text-[var(--pizza-red)] text-base font-medium transition-colors" href="#">Home</a>
+<a class="text-[var(--pizza-red)] text-base font-bold transition-colors relative" href="#">
+              Pedidos
+              <span class="absolute -bottom-2 left-0 h-1 w-full bg-[var(--pizza-red)] rounded-full"></span>
+</a>
+<a class="text-stone-600 hover:text-[var(--pizza-red)] text-base font-medium transition-colors" href="#">Carrinho</a>
+<a class="text-stone-600 hover:text-[var(--pizza-red)] text-base font-medium transition-colors" href="#">Perfil</a>
+</nav>
+</div>
+</header>
+<main class="flex-1 bg-gray-50 px-10 py-12">
+<div class="container mx-auto max-w-7xl">
+<h1 class="text-4xl font-extrabold tracking-tight text-stone-800 mb-8">Histórico de Pedidos</h1>
+<div class="mb-8 flex flex-wrap items-center justify-between gap-4 rounded-lg bg-white p-4 pizza-shadow">
+<div class="flex flex-wrap items-center gap-4">
+<h3 class="text-lg font-semibold text-stone-700">Filtrar por:</h3>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-stone-500">date_range</span>
+<input class="rounded-md border-gray-300 shadow-sm focus:border-indigo-300 focus:ring focus:ring-indigo-200 focus:ring-opacity-50" type="date"/>
+<span class="text-stone-500">-</span>
+<input class="rounded-md border-gray-300 shadow-sm focus:border-indigo-300 focus:ring focus:ring-indigo-200 focus:ring-opacity-50" type="date"/>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-stone-500">local_shipping</span>
+<select class="rounded-md border-gray-300 shadow-sm focus:border-indigo-300 focus:ring focus:ring-indigo-200 focus:ring-opacity-50">
+<option>Todos os Status</option>
+<option>Entregue</option>
+<option>Em Andamento</option>
+<option>Cancelado</option>
+</select>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<h3 class="text-lg font-semibold text-stone-700">Ordenar por:</h3>
+<select class="rounded-md border-gray-300 shadow-sm focus:border-indigo-300 focus:ring focus:ring-indigo-200 focus:ring-opacity-50">
+<option>Mais Recentes</option>
+<option>Mais Antigos</option>
+<option>Total: Maior para Menor</option>
+<option>Total: Menor para Maior</option>
+</select>
+</div>
+</div>
+<div class="space-y-6">
+<div class="bg-white rounded-xl pizza-shadow overflow-hidden transition-shadow duration-300 hover:shadow-xl">
+<div class="p-6">
+<div class="flex flex-wrap items-start justify-between gap-4">
+<div>
+<h2 class="text-2xl font-bold text-stone-800">Pedido #12045</h2>
+<p class="text-sm text-stone-500 mt-1">26 de Outubro, 2023</p>
+<span class="mt-2 inline-flex items-center gap-2 rounded-full bg-green-100 px-3 py-1 text-sm font-semibold text-[var(--pizza-green)]">
+<span class="material-symbols-outlined text-base">check_circle</span>
+                      Entregue
+                    </span>
+</div>
+<div class="text-right">
+<p class="text-2xl font-bold text-stone-800">R$42,80</p>
+<p class="text-sm text-stone-500 mt-1">Pago com Visa **** 4321</p>
+</div>
+</div>
+<div class="mt-6 border-t border-gray-200 pt-6">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<div class="flex items-center gap-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg size-28 shrink-0" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAvCig8TN_zYPAh9OgJKVjfe-MNMkde9cWJV9mut-31WecEj-LhkM4YZwG_aQw_EQrmS6Pgdt4Wf_O5OEXAMoSpGCZ95U-FV92yGSK6o9-oinXyt_LK76gcW8Hm6Qv6J2wE62mr16Bd-40USocyEc76OAo4kwlh3Kr2lMZzu48NWgkvVyu0CisKJEMLHxU0Mp11FTo4DqIXSFnldLfZZ5aaVeTRjloPlndh639jC8Hh1EZB7b6vrbmPvm150ieIhRLDD9EvRrttfBmv");'></div>
+<div>
+<p class="text-base font-semibold text-stone-800">Pizza Grande de Pepperoni</p>
+<p class="text-sm text-stone-500">Qtd: 1</p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg size-28 shrink-0" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCdx6M68BoCkLlN7_wgogXucdocuCo-NDk5HWAl9AuI6_HAnrR4sGXTn4cUBy-cR2hEjswB4TCDeRlWeWzySeHNChvTNtF7ubAa6H3RULLYCyZqfvy_xGsknGCeslvzUl84jTJkSzsMJqmRrxkIW_VlKRIIPkyEED9GGj6MLrWqnsMroOp1a741f78gfzzkSXHMZHfkGXcdtgiGdxRjEwieB3jcIjdIsokXd_S15nAoDA1y0ugK1SB6R62SEj8RLiSpxS_-JfAFiQHZ");'></div>
+<div>
+<p class="text-base font-semibold text-stone-800">Pizza Média de Queijo</p>
+<p class="text-sm text-stone-500">Qtd: 2</p>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-6 flex items-center justify-end gap-3">
+<button class="flex items-center justify-center gap-2 rounded-md h-11 px-6 bg-gray-100 hover:bg-gray-200 text-stone-800 text-base font-bold transition-colors">
+<span class="material-symbols-outlined">info</span>
+<span>Ver Detalhes</span>
+</button>
+<button class="flex items-center justify-center gap-2 rounded-md h-11 px-6 bg-[var(--pizza-red)] hover:bg-[#d42f11] text-white text-base font-bold transition-colors">
+<span class="material-symbols-outlined">replay</span>
+<span>Pedir Novamente</span>
+</button>
+</div>
+</div>
+</div>
+<div class="bg-white rounded-xl pizza-shadow overflow-hidden transition-shadow duration-300 hover:shadow-xl">
+<div class="p-6">
+<div class="flex flex-wrap items-start justify-between gap-4">
+<div>
+<h2 class="text-2xl font-bold text-stone-800">Pedido #11987</h2>
+<p class="text-sm text-stone-500 mt-1">15 de Outubro, 2023</p>
+<span class="mt-2 inline-flex items-center gap-2 rounded-full bg-yellow-100 px-3 py-1 text-sm font-semibold text-[var(--pizza-yellow)]">
+<span class="material-symbols-outlined text-base">hourglass_top</span>
+                      Em Andamento
+                    </span>
+</div>
+<div class="text-right">
+<p class="text-2xl font-bold text-stone-800">R$25,50</p>
+<p class="text-sm text-stone-500 mt-1">Pago com Mastercard **** 5678</p>
+</div>
+</div>
+<div class="mt-6 border-t border-gray-200 pt-6">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<div class="flex items-center gap-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg size-28 shrink-0" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD9E9s4XQd3UjFk_0X_uF7jQ_mK_x_z_y_c_o_n_s_t_r_u_c_t_e_d_U_R_L/c01-p01-0-1.jpg");'></div>
+<div>
+<p class="text-base font-semibold text-stone-800">Suprema Vegetariana</p>
+<p class="text-sm text-stone-500">Qtd: 1</p>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-6 flex items-center justify-end gap-3">
+<button class="flex items-center justify-center gap-2 rounded-md h-11 px-6 bg-gray-100 hover:bg-gray-200 text-stone-800 text-base font-bold transition-colors">
+<span class="material-symbols-outlined">info</span>
+<span>Ver Detalhes</span>
+</button>
+<button class="flex items-center justify-center gap-2 rounded-md h-11 px-6 bg-[var(--pizza-red)] hover:bg-[#d42f11] text-white text-base font-bold transition-colors">
+<span class="material-symbols-outlined">replay</span>
+<span>Pedir Novamente</span>
+</button>
+</div>
+</div>
+</div>
+<div class="bg-white rounded-xl pizza-shadow overflow-hidden transition-shadow duration-300 hover:shadow-xl">
+<div class="p-6">
+<div class="flex flex-wrap items-start justify-between gap-4">
+<div>
+<h2 class="text-2xl font-bold text-stone-800">Pedido #11901</h2>
+<p class="text-sm text-stone-500 mt-1">28 de Setembro, 2023</p>
+<span class="mt-2 inline-flex items-center gap-2 rounded-full bg-red-100 px-3 py-1 text-sm font-semibold text-red-600">
+<span class="material-symbols-outlined text-base">cancel</span>
+                      Cancelado
+                    </span>
+</div>
+<div class="text-right">
+<p class="text-2xl font-bold text-stone-800">R$55,00</p>
+<p class="text-sm text-stone-500 mt-1">Pago com Amex **** 1001</p>
+</div>
+</div>
+<div class="mt-6 border-t border-gray-200 pt-6">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<div class="flex items-center gap-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg size-28 shrink-0" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD9E9s4XQd3UjFk_0X_uF7jQ_mK_x_z_y_c_o_n_s_t_r_u_c_t_e_d_U_R_L/c01-p02-0-1.jpg");'></div>
+<div>
+<p class="text-base font-semibold text-stone-800">Pizza de Frango com Churrasco</p>
+<p class="text-sm text-stone-500">Qtd: 2</p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg size-28 shrink-0" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD9E9s4XQd3UjFk_0X_uF7jQ_mK_x_z_y_c_o_n_s_t_r_u_c_t_e_d_U_R_L/c01-p03-0-1.jpg");'></div>
+<div>
+<p class="text-base font-semibold text-stone-800">Palitos de Pão de Alho</p>
+<p class="text-sm text-stone-500">Qtd: 1</p>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-6 flex items-center justify-end gap-3">
+<button class="flex items-center justify-center gap-2 rounded-md h-11 px-6 bg-gray-100 hover:bg-gray-200 text-stone-800 text-base font-bold transition-colors">
+<span class="material-symbols-outlined">info</span>
+<span>Ver Detalhes</span>
+</button>
+<button class="flex items-center justify-center gap-2 rounded-md h-11 px-6 bg-[var(--pizza-red)] hover:bg-[#d42f11] text-white text-base font-bold transition-colors">
+<span class="material-symbols-outlined">replay</span>
+<span>Pedir Novamente</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</div>
+
+</body></html>

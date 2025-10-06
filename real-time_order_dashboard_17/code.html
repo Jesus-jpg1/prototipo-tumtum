@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Pizza Place - Orders Dashboard</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style type="text/tailwindcss">
+        :root {
+            --primary-red: #D9252C;
+            --primary-green: #28a745;
+            --light-bg: #FDF7F7;
+            --dark-text: #1A1A1A;
+            --secondary-text: #573D3D;
+        }
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .order-column {
+            @apply flex-shrink-0 w-full md:w-1/2 lg:w-1/4 p-2;
+        }
+        .order-column-content {
+             @apply bg-white/50 rounded-xl p-4 h-full;
+        }
+    </style>
+</head>
+<body class="bg-[var(--light-bg)] text-[var(--dark-text)]">
+<div class="flex flex-col min-h-screen">
+<header class="bg-white shadow-md sticky top-0 z-10">
+<div class="container mx-auto px-6 py-4 flex justify-between items-center">
+<div class="flex items-center gap-3">
+<svg class="h-8 w-8 text-[var(--primary-red)]" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M24 4C12.95 4 4 7.58 4 12c0 4.42 8.95 8 20 8s20-3.58 20-8c0-4.42-8.95-8-20-8zM4 24c0 4.42 8.95 8 20 8s20-3.58 20-8c0-4.42-8.95-8-20-8s-20 3.58-20 8zM4 36c0 4.42 8.95 8 20 8s20-3.58 20-8c0-4.42-8.95-8-20-8s-20 3.58-20 8z" fill="currentColor"></path>
+</svg>
+<h1 class="text-2xl font-bold">Pizza Place</h1>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-[var(--primary-red)] border-b-2 border-[var(--primary-red)] font-bold" href="#">Pedidos</a>
+<a class="text-gray-600 hover:text-[var(--primary-red)] font-medium" href="#">Cardápio</a>
+<a class="text-gray-600 hover:text-[var(--primary-red)] font-medium" href="#">Clientes</a>
+<a class="text-gray-600 hover:text-[var(--primary-red)] font-medium" href="#">Relatórios</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="relative text-gray-600 hover:text-[var(--primary-red)]">
+<span class="material-symbols-outlined">notifications</span>
+<span class="absolute -top-1 -right-1 flex h-4 w-4 items-center justify-center rounded-full bg-[var(--primary-red)] text-xs text-white">5</span>
+</button>
+<div class="w-10 h-10 rounded-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDYJdw1MFAKqDBQH0mMInCVrMlytc9e2CxMKWKudSGQ_EGCFK6js_gQ17DqW4xZQ9aBmOUigCT6X4ghnVTEbIJhyXKyliSgYd-RRVlvaVT7hZ38dZyu68BXnQKtMyjuRHtcW31F56TJ27bHeUC0VE-Uq-U6PBQSGNRBRN7by9sOALDlwzxlljF5hIIF2XDgGbMP9nygxC4_IBI64qX02uBWjlfto7jR2R3IM1h2Yqo8Bbz1jXfJY4TYiJb_60PXNvUWoSE-KgAaVb3B");'></div>
+</div>
+</div>
+</header>
+<main class="flex-grow container mx-auto px-6 py-8">
+<div class="mb-8">
+<h2 class="text-4xl font-bold">Painel de Pedidos em Tempo Real</h2>
+<p class="text-[var(--secondary-text)] mt-2">Arraste os pedidos para atualizar o status.</p>
+</div>
+<div class="flex flex-wrap -mx-2">
+<div class="order-column">
+<div class="order-column-content">
+<h3 class="text-lg font-bold mb-4 flex items-center gap-2"><span class="material-symbols-outlined text-[var(--primary-red)]">receipt_long</span>Pedidos Recebidos</h3>
+<div class="space-y-4">
+<div class="bg-white rounded-lg shadow-lg cursor-grab active:cursor-grabbing">
+<div class="p-5">
+<div class="flex justify-between items-start mb-3">
+<h4 class="text-lg font-bold">Pedido #12350</h4>
+<span class="bg-red-100 text-red-800 text-xs font-semibold px-2.5 py-0.5 rounded-full">Novo</span>
+</div>
+<div class="space-y-2 text-sm text-[var(--secondary-text)]">
+<p><strong class="font-medium text-[var(--dark-text)]">Cliente:</strong> Maria Oliveira</p>
+<div>
+<strong class="font-medium text-[var(--dark-text)]">Itens:</strong>
+<ul class="list-disc list-inside ml-2">
+<li>1x Pizza G Calabresa</li>
+<li>1x Refrigerante 2L</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="order-column">
+<div class="order-column-content">
+<h3 class="text-lg font-bold mb-4 flex items-center gap-2"><span class="material-symbols-outlined text-[var(--primary-red)]">local_fire_department</span>Em Preparo</h3>
+<div class="space-y-4">
+<div class="bg-white rounded-lg shadow-lg cursor-grab active:cursor-grabbing">
+<div class="p-5">
+<div class="flex justify-between items-start mb-3">
+<h4 class="text-lg font-bold">Pedido #12345</h4>
+</div>
+<div class="space-y-2 text-sm text-[var(--secondary-text)]">
+<p><strong class="font-medium text-[var(--dark-text)]">Cliente:</strong> Sarah Johnson</p>
+<div>
+<strong class="font-medium text-[var(--dark-text)]">Itens:</strong>
+<ul class="list-disc list-inside ml-2">
+<li>1x Pizza G Pepperoni</li>
+<li>1x Pizza M Vegetariana</li>
+<li>2x Pão de Alho</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-white rounded-lg shadow-lg cursor-grab active:cursor-grabbing">
+<div class="p-5">
+<div class="flex justify-between items-start mb-3">
+<h4 class="text-lg font-bold">Pedido #12348</h4>
+</div>
+<div class="space-y-2 text-sm text-[var(--secondary-text)]">
+<p><strong class="font-medium text-[var(--dark-text)]">Cliente:</strong> David Wilson</p>
+<div>
+<strong class="font-medium text-[var(--dark-text)]">Itens:</strong>
+<ul class="list-disc list-inside ml-2">
+<li>1x Pizza G Amantes de Carne</li>
+<li>1x Salada Caesar</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="order-column">
+<div class="order-column-content">
+<h3 class="text-lg font-bold mb-4 flex items-center gap-2"><span class="material-symbols-outlined text-[var(--primary-red)]">local_pizza</span>Pronto</h3>
+<div class="space-y-4">
+<div class="bg-white rounded-lg shadow-lg cursor-grab active:cursor-grabbing">
+<div class="p-5">
+<div class="flex justify-between items-start mb-3">
+<h4 class="text-lg font-bold">Pedido #12346</h4>
+</div>
+<div class="space-y-2 text-sm text-[var(--secondary-text)]">
+<p><strong class="font-medium text-[var(--dark-text)]">Cliente:</strong> Michael Brown</p>
+<div>
+<strong class="font-medium text-[var(--dark-text)]">Itens:</strong>
+<ul class="list-disc list-inside ml-2">
+<li>1x Pizza G Queijo</li>
+<li>1x Asas de Frango (10 un)</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-white rounded-lg shadow-lg cursor-grab active:cursor-grabbing">
+<div class="p-5">
+<div class="flex justify-between items-start mb-3">
+<h4 class="text-lg font-bold">Pedido #12349</h4>
+</div>
+<div class="space-y-2 text-sm text-[var(--secondary-text)]">
+<p><strong class="font-medium text-[var(--dark-text)]">Cliente:</strong> Jessica Lee</p>
+<div>
+<strong class="font-medium text-[var(--dark-text)]">Itens:</strong>
+<ul class="list-disc list-inside ml-2">
+<li>1x Pizza M Frango BBQ</li>
+<li>1x Sticks de Mozzarella</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="order-column">
+<div class="order-column-content">
+<h3 class="text-lg font-bold mb-4 flex items-center gap-2"><span class="material-symbols-outlined text-[var(--primary-red)]">moped</span>Saiu para Entrega</h3>
+<div class="space-y-4">
+<div class="bg-white rounded-lg shadow-lg cursor-grab active:cursor-grabbing">
+<div class="p-5">
+<div class="flex justify-between items-start mb-3">
+<h4 class="text-lg font-bold">Pedido #12347</h4>
+</div>
+<div class="space-y-2 text-sm text-[var(--secondary-text)]">
+<p><strong class="font-medium text-[var(--dark-text)]">Cliente:</strong> Emily Davis</p>
+<div>
+<strong class="font-medium text-[var(--dark-text)]">Itens:</strong>
+<ul class="list-disc list-inside ml-2">
+<li>2x Pizza M Havaiana</li>
+<li>1x Breadsticks</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

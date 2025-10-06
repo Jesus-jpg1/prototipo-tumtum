@@ -1,0 +1,182 @@
+<html><head>
+<meta charset="utf-8"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900&amp;family=Plus+Jakarta+Sans%3Awght%40400%3B500%3B600%3B700%3B800" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<title>Stitch Design</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style type="text/tailwindcss">
+      :root {
+        --primary-50: #fef8f4;
+        --primary-100: #fdeee6;
+        --primary-200: #fbdac8;
+        --primary-300: #f9c1a5;
+        --primary-400: #f69f7a;
+        --primary-500: #f27c4f;
+        --primary-600: #ec5b13;
+        --primary-700: #c1460c;
+        --primary-800: #98380e;
+        --primary-900: #792f0f;
+        --primary-950: #401505;
+        --secondary-50: #fcf9f8;
+        --secondary-100: #f3ebe7;
+        --secondary-200: #e7d7cf;
+        --secondary-300: #d6bcae;
+        --secondary-400: #c29e8b;
+        --secondary-500: #b3856d;
+        --secondary-600: #9a664c;
+        --secondary-700: #81513d;
+        --secondary-800: #6a4435;
+        --secondary-900: #57392e;
+        --secondary-950: #2d1d18;
+      }
+    </style>
+</head>
+<body class="bg-[var(--secondary-50)]" style='font-family: "Plus Jakarta Sans", "Noto Sans", sans-serif;'>
+<div class="relative flex size-full min-h-screen flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-[var(--secondary-100)] px-10 py-3">
+<div class="flex items-center gap-4 text-slate-900">
+<svg class="h-8 w-8 text-[var(--primary-600)]" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><path d="M24 4C12.95 4 4 12.95 4 24C4 35.05 12.95 44 24 44C35.05 44 44 35.05 44 24C44 12.95 35.05 4 24 4ZM24 34C19.58 34 16 30.42 16 26C16 23.36 17.5 21.07 19.82 19.82C19.34 19.32 19 18.69 19 18C19 16.9 19.9 16 21 16C21.69 16 22.32 16.34 22.82 16.82C23.07 16.58 23.36 16.38 23.68 16.22C23.56 15.65 23.5 15.06 23.5 14.45C23.5 11.45 25.95 9 29 9C32.05 9 34.5 11.45 34.5 14.45C34.5 15.06 34.44 15.65 34.32 16.22C36.42 17.18 38 19.38 38 22C38 24.76 35.76 27 33 27H32V30C32 32.21 30.21 34 28 34H24Z" fill="currentColor"></path></svg>
+<h2 class="text-slate-900 text-lg font-bold leading-tight tracking-[-0.015em]">PizzaApp</h2>
+</div>
+<nav class="flex items-center gap-6">
+<a class="text-slate-900 text-sm font-medium leading-normal hover:text-[var(--primary-600)] transition-colors" href="#">Dashboard</a>
+<a class="text-slate-900 text-sm font-medium leading-normal hover:text-[var(--primary-600)] transition-colors" href="#">Orders</a>
+<a class="text-slate-900 text-sm font-medium leading-normal hover:text-[var(--primary-600)] transition-colors" href="#">Personnel</a>
+<a class="text-slate-900 text-sm font-medium leading-normal hover:text-[var(--primary-600)] transition-colors" href="#">Customers</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="flex items-center justify-center rounded-full h-10 w-10 bg-[var(--secondary-100)] text-slate-900 hover:bg-[var(--secondary-200)] transition-colors">
+<span class="material-symbols-outlined text-2xl"> notifications </span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCoAo9Nag0efv4Bt4KtZXxcujloUdoUUdfZanYOGpRajwBeKsDBkdzSPX3XlNiToBmdwbILmV81NaoKrHqTOkT54qAehO9PzEqiTy0JY6y-_1Rd_Q_LIzzxj2jTJ9PMFRIjQhIwneFClt4eHYAfIT4F8w7ugf1y8S_4_SE8BH3lMraBT-93dkC8sPbJ-K147eiRXZFWrH_nA6aZsZvTGLm-QFBi3d0oDz0dKv_WzV_WPr-3ipTCcdCoYXQiXLrDHZ6NY1ldQ53CpOID");'></div>
+</div>
+</header>
+<main class="flex-1 px-10 py-8">
+<div class="mx-auto max-w-7xl">
+<div class="mb-8">
+<h1 class="text-slate-900 text-3xl font-bold tracking-tight">Delivery Personnel Profile</h1>
+<p class="text-[var(--secondary-600)] mt-1">View and manage delivery personnel details and performance.</p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+<div class="lg:col-span-2">
+<div class="bg-white rounded-lg shadow-sm p-6 mb-8">
+<div class="flex items-center gap-6">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-24 h-24" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDsfRL5TmNpEeK3y1Tpo9VHA-LvDTGFaJG0iq4PMXsX5R4upj2aI1ttz8EaakbYNlNR-VLjY5pi2c9336Q1xTEg--eD9mzdhhT3me2gZdrl_y9m7q31-KEduSlvgHdA9Zceyvh_0wqe5W6oB0OhA_AIui2iP_nEIZAVuqYvYWCkA4wYXcZLvHfXBWmzzbQvoE_S-YmDZIWzFLzgvv75llT9ifcLUm6Cr10dnHogjidEjtQet7c3C5ZSvdYzY8CdFBALw1JnSsQKsYNR");'></div>
+<div class="flex-1">
+<h2 class="text-slate-900 text-2xl font-bold">Ethan Carter</h2>
+<p class="text-[var(--secondary-600)]">Delivery Personnel</p>
+<p class="text-[var(--secondary-600)] text-sm">Employee ID: 78901</p>
+</div>
+<button class="flex items-center justify-center gap-2 rounded-md h-10 px-4 bg-white text-slate-900 border border-[var(--secondary-200)] hover:bg-[var(--secondary-100)] transition-colors text-sm font-semibold">
+<span class="material-symbols-outlined text-lg"> edit </span>
+<span>Edit Profile</span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="bg-white rounded-lg shadow-sm">
+<div class="p-6 border-b border-[var(--secondary-100)]">
+<h3 class="text-lg font-semibold text-slate-900">Contact Information</h3>
+</div>
+<div class="p-6 space-y-4">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-[var(--primary-100)] flex items-center justify-center text-[var(--primary-600)]">
+<span class="material-symbols-outlined"> phone </span>
+</div>
+<div>
+<p class="text-[var(--secondary-600)] text-sm">Phone</p>
+<p class="text-slate-900 font-medium">(555) 123-4567</p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-[var(--primary-100)] flex items-center justify-center text-[var(--primary-600)]">
+<span class="material-symbols-outlined"> mail </span>
+</div>
+<div>
+<p class="text-[var(--secondary-600)] text-sm">Email</p>
+<p class="text-slate-900 font-medium">ethan.carter@email.com</p>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-white rounded-lg shadow-sm">
+<div class="p-6 border-b border-[var(--secondary-100)]">
+<h3 class="text-lg font-semibold text-slate-900">Vehicle Details</h3>
+</div>
+<div class="p-6 space-y-4">
+<div class="flex items-start gap-4">
+<div class="w-10 h-10 rounded-full bg-[var(--primary-100)] flex items-center justify-center text-[var(--primary-600)] shrink-0">
+<span class="material-symbols-outlined"> directions_car </span>
+</div>
+<div>
+<p class="text-[var(--secondary-600)] text-sm">Vehicle</p>
+<p class="text-slate-900 font-medium">Honda Civic</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-10 h-10 rounded-full bg-[var(--primary-100)] flex items-center justify-center text-[var(--primary-600)] shrink-0">
+<span class="material-symbols-outlined"> pin </span>
+</div>
+<div>
+<p class="text-[var(--secondary-600)] text-sm">License Plate</p>
+<p class="text-slate-900 font-medium">XYZ 123</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="lg:col-span-1 space-y-8">
+<div class="bg-white rounded-lg shadow-sm">
+<div class="p-6 border-b border-[var(--secondary-100)]">
+<h3 class="text-lg font-semibold text-slate-900">Performance Metrics</h3>
+</div>
+<div class="p-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-6">
+<div class="flex items-center gap-4 p-4 rounded-lg bg-[var(--secondary-50)]">
+<div class="w-12 h-12 rounded-full bg-[var(--primary-600)] text-white flex items-center justify-center">
+<span class="material-symbols-outlined"> timer </span>
+</div>
+<div>
+<p class="text-[var(--secondary-600)] text-sm">Avg. Delivery Time</p>
+<p class="text-slate-900 text-xl font-bold">25 mins</p>
+</div>
+</div>
+<div class="flex items-center gap-4 p-4 rounded-lg bg-[var(--secondary-50)]">
+<div class="w-12 h-12 rounded-full bg-[var(--primary-600)] text-white flex items-center justify-center">
+<span class="material-symbols-outlined"> local_pizza </span>
+</div>
+<div>
+<p class="text-[var(--secondary-600)] text-sm">Deliveries Completed</p>
+<p class="text-slate-900 text-xl font-bold">150</p>
+</div>
+</div>
+<div class="flex items-center gap-4 p-4 rounded-lg bg-[var(--secondary-50)]">
+<div class="w-12 h-12 rounded-full bg-[var(--primary-600)] text-white flex items-center justify-center">
+<span class="material-symbols-outlined"> star </span>
+</div>
+<div>
+<p class="text-[var(--secondary-600)] text-sm">Customer Rating</p>
+<p class="text-slate-900 text-xl font-bold">4.8 / 5.0</p>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-cover bg-center flex flex-col items-start justify-end rounded-lg h-64 p-6 text-white" style='background-image: linear-gradient(to top, rgba(0,0,0,0.7), rgba(0,0,0,0.1)), url("https://lh3.googleusercontent.com/aida-public/AB6AXuBDrpH6S7zugQIX1r30ZuoYb5qwsQjQrxhA4LJ9O8xpz8DCuz5HsvPNuxXX7jWWz7qvGngZ-GpYabkjCOpK_v-NCUnHCY_vCseWjhuSPQnlnt_GjuYlQYizQJ5xGQa0QRt-M228T2IRB8AZaTHlWdYHtrmm7UvI0fVWXLeN4hp__rbN_aRn_4fBbD5C0D7nMw7NTEx11vhcLeK1cLTewIpxTEDtbHn4MofO57oBv7htIz2nPOwurj1kGMiSLveq7VInfIXMAriv8KPC");'>
+<h3 class="text-xl font-bold">Real-time Order Dashboard</h3>
+<p class="text-sm mb-4">Monitor and manage incoming orders.</p>
+<button class="flex items-center justify-center gap-2 rounded-md h-10 px-4 bg-[var(--primary-600)] text-white hover:bg-[var(--primary-700)] transition-colors text-sm font-bold">
+<span>Go to Dashboard</span>
+<span class="material-symbols-outlined"> arrow_forward </span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</div>
+
+</body></html>
